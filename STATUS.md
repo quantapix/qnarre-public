@@ -1,7 +1,6 @@
 # qnarre-public — status
 
-_Snapshot: 2026-11-21. Refreshed per release run during the
-2026-06-01 → 2026-12-01 drive window._
+_Snapshot: 2026-11-21. Refreshed per release run._
 
 This is the release-narrative status of the legal-domain slice: what has
 landed, where the corpus program stands, and what is next. It is a companion
